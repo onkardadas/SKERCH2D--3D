@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/SKETCH2D3D">
+        <file>icons/circle.png</file>
+        <file>icons/rectangle.png</file>
+        <file>icons/square.png</file>
+    </qresource>
+</RCC>

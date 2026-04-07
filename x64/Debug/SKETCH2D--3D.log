@@ -1,0 +1,5 @@
+﻿   Qt/MSBuild: 3.4.1.0
+   Qt: 6.10.2
+  rcc SKETCH2D3D.qrc
+  qrc_SKETCH2D3D.cpp
+  SKETCH2D--3D.vcxproj -> C:\Users\onkar\source\repos\SKETCH2D--3D\x64\Debug\SKETCH2D--3D.exe

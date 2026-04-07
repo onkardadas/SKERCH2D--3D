@@ -1,0 +1,86 @@
+solid shape
+  facet normal 0 0 1
+    outer loop
+      vertex -4.70716 3.85327 7.6762
+      vertex -4.70716 -11.4991 7.6762
+      vertex 10.6452 -11.4991 7.6762
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -4.70716 3.85327 7.6762
+      vertex 10.6452 -11.4991 7.6762
+      vertex 10.6452 3.85327 7.6762
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -4.70716 3.85327 -7.6762
+      vertex 10.6452 -11.4991 -7.6762
+      vertex -4.70716 -11.4991 -7.6762
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -4.70716 3.85327 -7.6762
+      vertex 10.6452 3.85327 -7.6762
+      vertex 10.6452 -11.4991 -7.6762
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex -4.70716 3.85327 7.6762
+      vertex -4.70716 -11.4991 7.6762
+      vertex -4.70716 -11.4991 -7.6762
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex -4.70716 3.85327 7.6762
+      vertex -4.70716 -11.4991 -7.6762
+      vertex -4.70716 3.85327 -7.6762
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 10.6452 3.85327 7.6762
+      vertex 10.6452 -11.4991 7.6762
+      vertex 10.6452 -11.4991 -7.6762
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 10.6452 3.85327 7.6762
+      vertex 10.6452 -11.4991 -7.6762
+      vertex 10.6452 3.85327 -7.6762
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -4.70716 3.85327 7.6762
+      vertex 10.6452 3.85327 7.6762
+      vertex 10.6452 3.85327 -7.6762
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -4.70716 3.85327 7.6762
+      vertex 10.6452 3.85327 -7.6762
+      vertex -4.70716 3.85327 -7.6762
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -4.70716 -11.4991 7.6762
+      vertex 10.6452 -11.4991 7.6762
+      vertex 10.6452 -11.4991 -7.6762
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -4.70716 -11.4991 7.6762
+      vertex 10.6452 -11.4991 -7.6762
+      vertex -4.70716 -11.4991 -7.6762
+    endloop
+  endfacet
+endsolid shape
